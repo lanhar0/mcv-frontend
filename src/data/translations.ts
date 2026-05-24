@@ -16,16 +16,31 @@ export const translations = {
     lottery: "Lottery",
     promotions: "Promotions",
     vip: "VIP",
+    commission: "COMMISSION",
+    affiliateGuide: "AFFILIATE GUIDE",
+    product: "PRODUCT",
+    contactUs: "CONTACT US",
     
     // Sidebar
+    navigation: "Navigation",
     searchGames: "Search Games",
     winnerBoard: "Winner Board",
+    customerSupport: "Customer Support",
+    download: "Download",
+    affiliates: "Affiliates",
+    partnerships: "Partnerships",
+    games: "Games",
+    telegram: "Telegram",
+    facebook: "Facebook",
+    email: "Email",
+    support247: "24-7 CS",
     
     // Hero
     playNow: "PLAY NOW",
     
     // Sections
     featuredGames: "Featured Games",
+    seeAllGames: "See All Games",
     favourites: "Favourites",
     popularGames: "Popular Games",
     gameProviders: "Game Providers",
@@ -70,16 +85,31 @@ export const translations = {
     lottery: "লটারি",
     promotions: "প্রোমোশন",
     vip: "ভিআইপি",
+    commission: "কমিশন",
+    affiliateGuide: "এফিলিয়েট গাইড",
+    product: "প্রোডাক্ট",
+    contactUs: "যোগাযোগ করুন",
     
     // Sidebar
+    navigation: "নেভিগেশন",
     searchGames: "গেম খুঁজুন",
     winnerBoard: "বিজয়ী বোর্ড",
+    customerSupport: "গ্রাহক সহায়তা",
+    download: "ডাউনলোড",
+    affiliates: "এফিলিয়েট",
+    partnerships: "পার্টনারশিপ",
+    games: "গেম",
+    telegram: "টেলিগ্রাম",
+    facebook: "ফেসবুক",
+    email: "ইমেইল",
+    support247: "২৪-৭ সাপোর্ট",
     
     // Hero
     playNow: "এখনই খেলুন",
     
     // Sections
     featuredGames: "ফিচার্ড গেম",
+    seeAllGames: "সব গেম দেখুন",
     favourites: "ফেভারিট",
     popularGames: "জনপ্রিয় গেম",
     gameProviders: "গেম প্রোভাইডার",
